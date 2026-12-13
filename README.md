@@ -57,8 +57,8 @@ Production-ready e-commerce web application for **Pavitra Pitara** (Indian puja 
 | `TRUST_PROXY` | Set to `1` behind Render's reverse proxy | `1` |
 | `DATABASE_URL` | PostgreSQL connection string | `postgres://...` |
 | `PGSSL` | Set to `true` for managed PostgreSQL | `true` |
-| `ADMIN_USERNAME` | Admin login username | `admin` |
-| `ADMIN_PASSWORD_HASH` | Bcrypt hash of admin password | `$2b$12$...` |
+| `ADMIN_USERNAME` | Admin login username | `Eshant` |
+| `ADMIN_PASSWORD_HASH` | Bcrypt hash of admin password | `Panda08` |
 | `UPI_ID` | Merchant UPI ID shown after confirmation | `pavitrapitara@upi` |
 | `UPI_PAYEE_NAME` | Payee name shown with UPI ID | `Pavitra Pitara` |
 
