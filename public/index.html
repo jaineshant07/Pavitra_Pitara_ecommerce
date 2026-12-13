@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pavitra Pitara | Puja Samagri Kits — Bhakti ka Sahi Saathi</title>
+  <meta name="description" content="Complete Indian puja samagri kits packed in step order with Hindi and English vidhi cards and a clear buy-fresh list. Daily Puja, Shiv Puja, Satyanarayan Katha, and Navratri kits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-link">
+        <img src="/images/pavitra-pitara-logo.jpg" alt="Pavitra Pitara logo" class="brand-mini-logo" width="44" height="44">
+        <span>
+          Pavitra Pitara
+          <span class="brand-tagline-small">Bhakti ka Sahi Saathi</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/#launch-kits">Kits</a>
+        <a href="/track.html">Track Order</a>
+        <a href="/help.html">Help</a>
+        <button type="button" id="open-cart-btn" class="cart-btn" aria-label="Open Pitara cart">
+          Pitara <span id="cart-count" class="cart-badge">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Marigold Toran Garland -->
+  <div class="toran-strip" aria-hidden="true">
+    <svg class="toran-svg" viewBox="0 0 1200 30" preserveAspectRatio="none">
+      <path d="M0,4 Q75,24 150,4 T300,4 T450,4 T600,4 T750,4 T900,4 T1050,4 T1200,4" fill="none" stroke="#2F6B3A" stroke-width="2.5"/>
+      <g fill="#E2790B">
+        <circle cx="75" cy="14" r="7"/><circle cx="225" cy="14" r="7"/><circle cx="375" cy="14" r="7"/>
+        <circle cx="525" cy="14" r="7"/><circle cx="675" cy="14" r="7"/><circle cx="825" cy="14" r="7"/>
+        <circle cx="975" cy="14" r="7"/><circle cx="1125" cy="14" r="7"/>
+      </g>
+      <g fill="#B8862B">
+        <circle cx="150" cy="6" r="5"/><circle cx="300" cy="6" r="5"/><circle cx="450" cy="6" r="5"/>
+        <circle cx="600" cy="6" r="5"/><circle cx="750" cy="6" r="5"/><circle cx="900" cy="6" r="5"/>
+        <circle cx="1050" cy="6" r="5"/>
+      </g>
+    </svg>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <canvas id="petals-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <svg class="hero-mandala" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="88" fill="none" stroke="#B8862B" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <circle cx="100" cy="100" r="64" fill="none" stroke="#6E1013" stroke-width="1.5"/>
+        <circle cx="100" cy="100" r="38" fill="none" stroke="#E2790B" stroke-width="1.5"/>
+      </svg>
+
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">
+            <span class="diya-wrap" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24">
+                <path class="diya-flame" d="M12 2 C15 6, 15 10, 12 13 C9 10, 9 6, 12 2 Z" fill="#FBBF24"/>
+                <path d="M5 14 C5 18, 9 20, 12 20 C15 20, 19 18, 19 14 Z" fill="#E2790B"/>
+              </svg>
+            </span>
+            पूजा की पूरी तैयारी, एक पिटारे में
+          </span>
+          <h1>Puja ki poori tayyari, ek pitare mein</h1>
+          <p class="hero-lead">
+            Thoughtfully packed Indian puja samagri kits with numbered step-order pouches, a simple Hindi &amp; English vidhi card, and a clear list of what to buy fresh near puja day.
+          </p>
+          <div class="hero-actions">
+            <a href="#launch-kits" class="btn btn-primary">Explore Launch Kits</a>
+            <a href="#all-pujas" class="btn btn-secondary">Upcoming Puja Catalogue</a>
+          </div>
+        </div>
+
+        <div class="logo-stage">
+          <div class="aarti-ring" aria-hidden="true"></div>
+          <div class="hero-logo-card">
+            <img src="/images/pavitra-pitara-logo.jpg" alt="Pavitra Pitara — Bhakti ka Sahi Saathi" class="hero-logo-img" width="320" height="220">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Festival Order-By Banner -->
+    <section class="section" aria-label="Upcoming festival cut-off dates">
+      <div class="container">
+        <div id="next-festival-banner" class="festival-banner reveal">
+          <div>
+            <h2>Festival Order Cut-off Dates</h2>
+            <p class="m-0">Outstation orders close 8 days before a festival; local orders close 2 days before.</p>
+          </div>
+          <a href="/help.html" class="btn btn-secondary">See Delivery Rules</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Launch Kits -->
+    <section id="launch-kits" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Launch Kits — Ready to Order</h2>
+          <p class="section-sub">Four essential kits at launch. Delivery ₹60 on orders under ₹699, and free on ₹699 or above. Prepaid UPI at launch.</p>
+        </div>
+        <div id="launch-kits-grid" class="kits-grid kits-grid-4">
+          <p>Loading kits...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How a Kit is Packed -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>How Every Pitara Is Packed</h2>
+          <p class="section-sub">Designed so elders and busy families can set up their puja calmly without missing an item.</p>
+        </div>
+        <div class="info-grid info-grid-4 reveal">
+          <div class="info-card">
+            <span class="step-num">1</span>
+            <h3>Step-Order Pouches</h3>
+            <p>Each item is weighed, sealed, and labelled in Hindi and English with its step number. Powders are kept separate from camphor and incense.</p>
+          </div>
+          <div class="info-card">
+            <span class="step-num">2</span>
+            <h3>Bilingual Vidhi Card</h3>
+            <p>Simple Hindi and English instructions inside the box so every family member can follow along comfortably.</p>
+          </div>
+          <div class="info-card">
+            <span class="step-num">3</span>
+            <h3>Buy-Fresh Checklist</h3>
+            <p>Perishables like flowers, bel patra, milk, fruits, and banana leaves are listed clearly so you buy them fresh locally.</p>
+          </div>
+          <div class="info-card">
+            <span class="step-num">4</span>
+            <h3>Second Check &amp; Safe Packing</h3>
+            <p>Fragile clay items are cushioned in the middle. Matchboxes are left out because they cannot safely travel by courier.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Pujas (11 Coming Soon Kits) -->
+    <section id="all-pujas" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>All Pujas — Coming Soon</h2>
+          <p class="section-sub">Explore the full bilingual item lists for our next 11 festival and sanskar kits, and ask us to notify you when your kit is ready.</p>
+        </div>
+        <div id="coming-soon-grid" class="kits-grid kits-grid-3">
+          <p>Loading catalogue...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promises -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Our Promises</h2>
+          <p class="section-sub">Honest sourcing, clear labelling, and respect for family traditions.</p>
+        </div>
+        <div class="info-grid reveal">
+          <div class="info-card">
+            <h3>Honest About Regional Traditions</h3>
+            <p>Ritual items and counts differ by region, sampradaya, and family custom. We state the tradition each kit follows and share the full item list upfront so you can check with your elders or pandit.</p>
+          </div>
+          <div class="info-card">
+            <h3>48-Hour Free Replacement</h3>
+            <p>If any item arrives damaged or missing, write to us within 48 hours of delivery and we will replace it free of charge.</p>
+          </div>
+          <div class="info-card">
+            <h3>No Unverified Claims</h3>
+            <p>We do not make unverified claims for Gangajal, rudraksha, or samagri, and we never publish fake reviews or inflated customer counts.</p>
+          </div>
+          <div class="info-card">
+            <h3>Clear Cut-off Dates</h3>
+            <p>We close outstation festival orders 8 days before the festival date and local orders 2 days before, so your pitara reaches you in time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Why are flowers, milk, or fruits not inside the kit?</summary>
+            <p>Fresh items like flowers, bel patra, tulsi, milk, curd, and fruits spoil in transit. Every kit includes a separate "buy fresh" checklist in Hindi and English.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you include matchboxes?</summary>
+            <p>No. Matchboxes are left out because couriers restrict flammable items in parcels.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What are the delivery charges and payment options?</summary>
+            <p>Delivery is ₹60 for orders under ₹699, and free for orders of ₹699 or more. At launch, orders are prepaid only via UPI after order confirmation.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can items vary by region or family?</summary>
+            <p>Yes. Puja samagri differs across North, East, West, and South Indian households. Please review the bilingual contents list on each kit page before ordering.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Notify Modal -->
+  <div id="notify-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="notify-modal-title" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="notify-modal-title" class="modal-title">Tell me when it is ready</h2>
+        <button type="button" id="notify-close-btn" class="drawer-close modal-close" aria-label="Close">×</button>
+      </div>
+      <div id="notify-status"></div>
+      <form id="notify-form" class="form-grid mt-2">
+        <input type="hidden" id="notify-sku">
+        <div class="field">
+          <label for="notify-name">Your Name</label>
+          <input id="notify-name" type="text" required maxlength="120">
+        </div>
+        <div class="field">
+          <label for="notify-contact">Mobile Number or Email</label>
+          <input id="notify-contact" type="text" required maxlength="160">
+        </div>
+        <div class="field">
+          <label for="notify-city">City (Optional)</label>
+          <input id="notify-city" type="text" maxlength="80">
+        </div>
+        <button type="submit" class="btn btn-teal">Notify Me</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-label="Your Pitara Cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Your Pitara</h2>
+      <button type="button" id="close-cart-btn" class="drawer-close" aria-label="Close cart">×</button>
+    </div>
+    <div id="cart-drawer-items" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <div id="cart-drawer-summary"></div>
+      <a id="cart-checkout-link" href="/checkout.html" class="btn btn-primary w-full">Proceed to Checkout</a>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Pavitra Pitara — Bhakti ka Sahi Saathi</h3>
+        <p>Puja samagri kits packed in step order with bilingual Hindi &amp; English guidance and a clear buy-fresh list.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="list-plain">
+          <li><a href="/#launch-kits">Launch Kits</a></li>
+          <li><a href="/#all-pujas">Upcoming Kits</a></li>
+          <li><a href="/track.html">Track Order</a></li>
+          <li><a href="/help.html">Delivery &amp; Help</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Policies &amp; Admin</h3>
+        <ul class="list-plain">
+          <li><a href="/help.html#cutoff">Festival Cut-off Dates</a></li>
+          <li><a href="/help.html#replacement">48-Hour Replacement</a></li>
+          <li><a href="/help.html#privacy">Privacy Policy</a></li>
+          <li><a href="/admin.html">Admin Login</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="m-0">Pavitra Pitara • Ritual items differ by region and family tradition.</p>
+    </div>
+  </footer>
+
+  <script src="/js/motion.js" defer></script>
+  <script src="/js/app.js" defer></script>
+  <script src="/js/home.js" defer></script>
+</body>
+</html>

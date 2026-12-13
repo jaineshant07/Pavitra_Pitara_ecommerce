@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Pavitra Pitara</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-link">
+        <img src="/images/pavitra-pitara-logo.jpg" alt="Pavitra Pitara logo" class="brand-mini-logo" width="44" height="44">
+        <span>Pavitra Pitara<span class="brand-tagline-small">Admin Console</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Admin navigation">
+        <a href="/">Storefront</a>
+        <button type="button" id="admin-logout-btn" class="btn btn-secondary btn-sm">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <section id="admin-login-panel" class="panel narrow-440">
+        <h1>Admin Sign In</h1>
+        <div id="admin-login-error"></div>
+        <form id="admin-login-form" class="form-grid">
+          <div class="field">
+            <label for="admin-user">Username</label>
+            <input id="admin-user" type="text" required autocomplete="username">
+          </div>
+          <div class="field">
+            <label for="admin-pass">Password</label>
+            <input id="admin-pass" type="password" required autocomplete="current-password">
+          </div>
+          <button type="submit" class="btn btn-primary">Sign In</button>
+        </form>
+      </section>
+
+      <section id="admin-dashboard" class="is-hidden">
+        <div class="admin-tabs">
+          <button type="button" class="tab-btn active" data-tab="tab-orders">Orders</button>
+          <button type="button" class="tab-btn" data-tab="tab-enquiries">Enquiries</button>
+          <button type="button" class="tab-btn" data-tab="tab-products">Products</button>
+        </div>
+
+        <div id="tab-orders" class="panel tab-panel"></div>
+        <div id="tab-enquiries" class="panel tab-panel is-hidden"></div>
+        <div id="tab-products" class="panel tab-panel is-hidden"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/js/app.js" defer></script>
+  <script src="/js/admin.js" defer></script>
+</body>
+</html>

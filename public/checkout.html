@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Pavitra Pitara</title>
+  <meta name="description" content="Complete your Pavitra Pitara puja samagri kit order request.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-link">
+        <img src="/images/pavitra-pitara-logo.jpg" alt="Pavitra Pitara logo" class="brand-mini-logo" width="44" height="44">
+        <span>Pavitra Pitara<span class="brand-tagline-small">Bhakti ka Sahi Saathi</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/track.html">Track Order</a>
+        <a href="/help.html">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container detail-grid">
+      <section class="panel">
+        <h1>Delivery Details</h1>
+        <p class="section-sub mb-2">Prepaid orders only at launch. We collect payment by UPI after confirming your order.</p>
+        <div id="checkout-error"></div>
+        <form id="checkout-form" class="form-grid">
+          <div class="field">
+            <label for="co-name">Full Name</label>
+            <input id="co-name" type="text" required maxlength="120" autocomplete="name">
+          </div>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="co-mobile">10-Digit Mobile Number</label>
+              <input id="co-mobile" type="tel" required maxlength="15" placeholder="9876543210" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="co-email">Email (Optional)</label>
+              <input id="co-email" type="email" maxlength="160" autocomplete="email">
+            </div>
+          </div>
+          <div class="field">
+            <label for="co-address">House / Flat, Street &amp; Landmark</label>
+            <textarea id="co-address" rows="3" required maxlength="500" autocomplete="street-address"></textarea>
+          </div>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="co-city">City</label>
+              <input id="co-city" type="text" required maxlength="80" autocomplete="address-level2">
+            </div>
+            <div class="field">
+              <label for="co-state">State</label>
+              <input id="co-state" type="text" required maxlength="80" autocomplete="address-level1">
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="co-pin">6-Digit PIN Code</label>
+              <input id="co-pin" type="text" required pattern="\d{6}" maxlength="6" inputmode="numeric" autocomplete="postal-code">
+            </div>
+            <div class="field">
+              <label for="co-note">Note (Optional — e.g. puja date)</label>
+              <input id="co-note" type="text" maxlength="400">
+            </div>
+          </div>
+          <button type="submit" id="place-order-btn" class="btn btn-primary">Confirm Order Request</button>
+        </form>
+      </section>
+
+      <aside class="panel">
+        <h2>Your Pitara Summary</h2>
+        <div id="checkout-items"></div>
+        <div id="checkout-totals"></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom footer-compact">
+      <p class="m-0">Pavitra Pitara — Bhakti ka Sahi Saathi • <a href="/help.html">Help &amp; Policies</a></p>
+    </div>
+  </footer>
+
+  <script src="/js/motion.js" defer></script>
+  <script src="/js/app.js" defer></script>
+  <script src="/js/checkout.js" defer></script>
+</body>
+</html>

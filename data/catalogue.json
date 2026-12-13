@@ -1,0 +1,530 @@
+{
+  "festivals": [
+    {
+      "name": "Maha Shivratri",
+      "name_hi": "महाशिवरात्रि",
+      "date": "2027-03-06",
+      "recommended_sku": "PP-SHIV",
+      "note": "Confirm exact date with your local panchang."
+    },
+    {
+      "name": "Holi / Holika Dahan",
+      "name_hi": "होली / होलिका दहन",
+      "date": "2027-03-22",
+      "recommended_sku": "PP-DAILY",
+      "note": "Confirm exact date with your local panchang."
+    },
+    {
+      "name": "Chaitra Navratri",
+      "name_hi": "चैत्र नवरात्रि",
+      "date": "2027-04-07",
+      "recommended_sku": "PP-NAV",
+      "note": "Confirm exact date with your local panchang."
+    },
+    {
+      "name": "Akshaya Tritiya",
+      "name_hi": "अक्षय तृतीया",
+      "date": "2027-05-09",
+      "recommended_sku": "PP-SAT",
+      "note": "Confirm exact date with your local panchang."
+    },
+    {
+      "name": "Vat Savitri",
+      "name_hi": "वट सावित्री",
+      "date": "2027-06-04",
+      "recommended_sku": "PP-DAILY",
+      "note": "Confirm exact date with your local panchang."
+    },
+    {
+      "name": "Guru Purnima",
+      "name_hi": "गुरु पूर्णिमा",
+      "date": "2027-07-18",
+      "recommended_sku": "PP-SAT",
+      "note": "Confirm exact date with your local panchang."
+    },
+    {
+      "name": "Ganesh Chaturthi",
+      "name_hi": "गणेश चतुर्थी",
+      "date": "2027-09-04",
+      "recommended_sku": "PP-GAN",
+      "note": "Confirm exact date with your local panchang."
+    },
+    {
+      "name": "Sharad Navratri",
+      "name_hi": "शारदीय नवरात्रि",
+      "date": "2027-09-30",
+      "recommended_sku": "PP-NAV",
+      "note": "Confirm exact date with your local panchang."
+    },
+    {
+      "name": "Karwa Chauth",
+      "name_hi": "करवा चौथ",
+      "date": "2027-10-18",
+      "recommended_sku": "PP-KAR",
+      "note": "Confirm exact date with your local panchang."
+    },
+    {
+      "name": "Diwali",
+      "name_hi": "दीपावली",
+      "date": "2027-10-29",
+      "recommended_sku": "PP-DIW",
+      "note": "Confirm exact date with your local panchang."
+    }
+  ],
+  "products": [
+    {
+      "sku": "PP-DAILY",
+      "slug": "daily-puja-30-days",
+      "name_en": "Daily Puja Kit (30 Days)",
+      "name_hi": "दैनिक पूजा किट (30 दिन)",
+      "category": "Daily Puja",
+      "status": "active",
+      "price_inr": 399,
+      "stock": 40,
+      "is_visible": true,
+      "short_desc": "Essential 30-day daily worship samagri packed in labelled pouches with a Hindi & English vidhi guide.",
+      "tradition_note": "Packed for North Indian daily ghar-mandir practice. Ritual items and counts may differ by region and family tradition.",
+      "contents": [
+        { "en": "Cotton wicks", "hi": "रुई की बाती", "qty": "60 pieces" },
+        { "en": "Agarbatti", "hi": "अगरबत्ती", "qty": "1 pack" },
+        { "en": "Dhoop", "hi": "धूपबत्ती", "qty": "20 pieces" },
+        { "en": "Camphor", "hi": "कपूर", "qty": "25 g" },
+        { "en": "Roli / Kumkum", "hi": "रोली / कुमकुम", "qty": "20 g" },
+        { "en": "Haldi (Turmeric)", "hi": "हल्दी", "qty": "20 g" },
+        { "en": "Chandan tika", "hi": "चंदन टीका", "qty": "1 pack" },
+        { "en": "Akshat rice", "hi": "अक्षत चावल", "qty": "50 g" },
+        { "en": "Moli / Kalawa", "hi": "मौली / कलावा", "qty": "1 roll" },
+        { "en": "Clay diya", "hi": "मिट्टी का दीपक", "qty": "1 piece" }
+      ],
+      "buy_fresh": [
+        { "en": "Fresh flowers", "hi": "ताजे फूल" },
+        { "en": "Ghee or oil for diya", "hi": "दीपक के लिए घी या तेल" },
+        { "en": "Prasad (sweets / fruit)", "hi": "प्रसाद (मिठाई / फल)" }
+      ]
+    },
+    {
+      "sku": "PP-SHIV",
+      "slug": "shiv-puja",
+      "name_en": "Shiv Puja Kit",
+      "name_hi": "शिव पूजा किट",
+      "category": "Shiva Puja",
+      "status": "active",
+      "price_inr": 549,
+      "stock": 35,
+      "is_visible": true,
+      "short_desc": "Complete Shiv Abhishek & Shivratri samagri in step-order pouches with bilingual vidhi card.",
+      "tradition_note": "Follows common North Indian Shiv Abhishek practice. Offerings differ by region and family sampradaya.",
+      "contents": [
+        { "en": "Vibhuti / Bhasma", "hi": "विभूति / भस्म", "qty": "1 pack" },
+        { "en": "Chandan", "hi": "चंदन", "qty": "1 pack" },
+        { "en": "Agarbatti", "hi": "अगरबत्ती", "qty": "1 pack" },
+        { "en": "Dhoop", "hi": "धूप", "qty": "1 pack" },
+        { "en": "Camphor", "hi": "कपूर", "qty": "1 pack" },
+        { "en": "Cotton wicks", "hi": "रुई की बाती", "qty": "1 pack" },
+        { "en": "Clay diyas", "hi": "मिट्टी के दीये", "qty": "2 pieces" },
+        { "en": "Moli / Kalawa", "hi": "मौली", "qty": "1 roll" },
+        { "en": "Janeu", "hi": "जनेऊ", "qty": "2 pieces" },
+        { "en": "Akshat rice", "hi": "अक्षत चावल", "qty": "1 pack" },
+        { "en": "Small rudraksha mala", "hi": "छोटी रुद्राक्ष माला", "qty": "1 piece" },
+        { "en": "Gangajal", "hi": "गंगाजल", "qty": "100 ml" },
+        { "en": "Hindi & English vidhi card", "hi": "विधि कार्ड", "qty": "1 card" }
+      ],
+      "buy_fresh": [
+        { "en": "Bel patra", "hi": "बेलपत्र" },
+        { "en": "Raw milk", "hi": "कच्चा दूध" },
+        { "en": "Curd", "hi": "दही" },
+        { "en": "Honey", "hi": "शहद" },
+        { "en": "Seasonal fruits", "hi": "ताजे फल" },
+        { "en": "White flowers", "hi": "सफेद फूल" }
+      ]
+    },
+    {
+      "sku": "PP-SAT",
+      "slug": "satyanarayan-katha",
+      "name_en": "Satyanarayan Katha Kit",
+      "name_hi": "सत्यनारायण कथा किट",
+      "category": "Vishnu Puja / Katha",
+      "status": "active",
+      "price_inr": 899,
+      "stock": 25,
+      "is_visible": true,
+      "short_desc": "Full home katha kit with kalash, vastra, hawan samagri, and Satyanarayan Katha book.",
+      "tradition_note": "Prepared for North Indian household Satyanarayan Katha. Regional and family customs may require extra items.",
+      "contents": [
+        { "en": "Yellow and red cloth", "hi": "पीला और लाल वस्त्र", "qty": "1 set" },
+        { "en": "Small kalash", "hi": "छोटा कलश", "qty": "1 piece" },
+        { "en": "Roli, haldi, sindoor, chandan", "hi": "रोली, हल्दी, सिंदूर, चंदन", "qty": "1 set" },
+        { "en": "Akshat rice", "hi": "अक्षत चावल", "qty": "1 pack" },
+        { "en": "Supari (betel nut)", "hi": "सुपारी", "qty": "7 pieces" },
+        { "en": "Haldi root, clove, cardamom", "hi": "हल्दी गांठ, लौंग, इलायची", "qty": "1 set" },
+        { "en": "Janeu", "hi": "जनेऊ", "qty": "5 pieces" },
+        { "en": "Moli / Kalawa", "hi": "मौली", "qty": "1 roll" },
+        { "en": "Agarbatti and dhoop", "hi": "अगरबत्ती और धूप", "qty": "1 set" },
+        { "en": "Camphor", "hi": "कपूर", "qty": "1 pack" },
+        { "en": "Diyas and wicks", "hi": "दीपक और बाती", "qty": "1 set" },
+        { "en": "Hawan samagri", "hi": "हवन सामग्री", "qty": "1 pack" },
+        { "en": "Gangajal", "hi": "गंगाजल", "qty": "1 bottle" },
+        { "en": "Satyanarayan Katha book", "hi": "सत्यनारायण कथा पुस्तक", "qty": "1 book" }
+      ],
+      "buy_fresh": [
+        { "en": "Banana leaves", "hi": "केले के पत्ते" },
+        { "en": "Bananas & seasonal fruits", "hi": "केले और फल" },
+        { "en": "Panchamrit ingredients", "hi": "पंचामृत सामग्री" },
+        { "en": "Atta prasad (panjiri)", "hi": "प्रसाद (पंजीरी)" },
+        { "en": "Fresh flowers", "hi": "ताजे फूल" },
+        { "en": "Tulsi leaves", "hi": "तुलसी दल" }
+      ]
+    },
+    {
+      "sku": "PP-NAV",
+      "slug": "navratri",
+      "name_en": "Navratri Kit",
+      "name_hi": "नवरात्रि पूजा किट",
+      "category": "Navratri / Devi Puja",
+      "status": "active",
+      "price_inr": 999,
+      "stock": 25,
+      "is_visible": true,
+      "short_desc": "Kalash sthapana, jawara (barley) tray, chunri, shringar set, and Devi vidhi & aarti book.",
+      "tradition_note": "Designed for North Indian Navratri kalash sthapana. Ritual items vary by region and kul-parampara.",
+      "contents": [
+        { "en": "Red chunri", "hi": "लाल चुनरी", "qty": "1 piece" },
+        { "en": "Red cloth", "hi": "लाल वस्त्र", "qty": "1 piece" },
+        { "en": "Shringar set", "hi": "श्रृंगार सेट", "qty": "1 set" },
+        { "en": "Kalash", "hi": "कलश", "qty": "1 piece" },
+        { "en": "Barley seeds & soil tray", "hi": "जौ और मिट्टी का पात्र", "qty": "1 set" },
+        { "en": "Roli, haldi, sindoor, akshat", "hi": "रोली, हल्दी, सिंदूर, अक्षत", "qty": "1 set" },
+        { "en": "Supari, clove, cardamom", "hi": "सुपारी, लौंग, इलायची", "qty": "1 set" },
+        { "en": "Moli / Kalawa", "hi": "मौली", "qty": "1 roll" },
+        { "en": "Agarbatti and dhoop", "hi": "अगरबत्ती और धूप", "qty": "1 set" },
+        { "en": "Camphor", "hi": "कपूर", "qty": "1 pack" },
+        { "en": "Diyas and wicks", "hi": "दीपक और बाती", "qty": "1 set" },
+        { "en": "Vidhi and aarti book", "hi": "विधि और आरती पुस्तक", "qty": "1 book" }
+      ],
+      "buy_fresh": [
+        { "en": "Coconut with husk", "hi": "जटा वाला नारियल" },
+        { "en": "Mango leaves", "hi": "आम के पत्ते" },
+        { "en": "Seasonal fruits", "hi": "ताजे फल" },
+        { "en": "Red flowers & garland", "hi": "लाल फूल और माला" }
+      ]
+    },
+    {
+      "sku": "PP-GAN",
+      "slug": "ganesh-puja",
+      "name_en": "Ganesh Puja Kit",
+      "name_hi": "गणेश पूजा किट",
+      "category": "Ganesh Puja",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Ganesh Chaturthi and Sankashti worship essentials.",
+      "tradition_note": "Catalogue reference list. Confirm local and family-specific requirements before puja.",
+      "contents": [
+        { "en": "Durva grass", "hi": "दूर्वा", "qty": "1 fresh bundle (buy fresh)" },
+        { "en": "Red flowers", "hi": "लाल फूल", "qty": "1 small offering (buy fresh)" },
+        { "en": "Modak / Laddoo", "hi": "मोदक / लड्डू", "qty": "5 or as tradition (buy fresh)" },
+        { "en": "Coconut", "hi": "नारियल", "qty": "1 piece" },
+        { "en": "Betel nut", "hi": "सुपारी", "qty": "2 pieces" },
+        { "en": "Janeu", "hi": "जनेऊ", "qty": "1 piece" },
+        { "en": "Red cloth", "hi": "लाल वस्त्र", "qty": "1 piece" },
+        { "en": "Haldi and kumkum", "hi": "हल्दी और कुमकुम", "qty": "1 small pack each" },
+        { "en": "Akshat rice", "hi": "अक्षत चावल", "qty": "1 small pack" },
+        { "en": "Incense and diya set", "hi": "धूप-अगरबत्ती और दीपक", "qty": "1 set" }
+      ],
+      "buy_fresh": [
+        { "en": "Durva grass", "hi": "ताजी दूर्वा" },
+        { "en": "Red flowers", "hi": "लाल फूल" },
+        { "en": "Modak / Laddoo", "hi": "मोदक / लड्डू" }
+      ]
+    },
+    {
+      "sku": "PP-LAK",
+      "slug": "lakshmi-puja",
+      "name_en": "Lakshmi Puja Kit",
+      "name_hi": "लक्ष्मी पूजा किट",
+      "category": "Lakshmi Puja",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Lakshmi-Ganesh worship essentials for home and shop pujas.",
+      "tradition_note": "Catalogue reference list. Offerings vary by region and family custom.",
+      "contents": [
+        { "en": "Lakshmi-Ganesh photo/idol", "hi": "लक्ष्मी-गणेश चित्र/मूर्ति", "qty": "1 set" },
+        { "en": "Lotus / flowers", "hi": "कमल / फूल", "qty": "1 offering (buy fresh)" },
+        { "en": "Red cloth", "hi": "लाल वस्त्र", "qty": "1 piece" },
+        { "en": "Kalash", "hi": "कलश", "qty": "1 piece" },
+        { "en": "Mango leaves", "hi": "आम के पत्ते", "qty": "5 leaves (buy fresh)" },
+        { "en": "Coconut", "hi": "नारियल", "qty": "1 piece" },
+        { "en": "Coins", "hi": "पूजन के सिक्के", "qty": "5 pieces or as desired" },
+        { "en": "Kheel and batasha", "hi": "खील और बताशा", "qty": "1 small pack each" },
+        { "en": "Kumkum, haldi, akshat", "hi": "कुमकुम, हल्दी, अक्षत", "qty": "1 small pack each" },
+        { "en": "Diya, wicks and camphor", "hi": "दीपक, बाती और कपूर", "qty": "1 set" }
+      ],
+      "buy_fresh": [
+        { "en": "Lotus / fresh flowers", "hi": "कमल / ताजे फूल" },
+        { "en": "Mango leaves", "hi": "आम के पत्ते" }
+      ]
+    },
+    {
+      "sku": "PP-DUR",
+      "slug": "durga-puja",
+      "name_en": "Durga Puja Kit",
+      "name_hi": "दुर्गा पूजा किट",
+      "category": "Devi Puja",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Devi worship essentials with chunri, shringar, kalash, and sindoor.",
+      "tradition_note": "Catalogue reference list. Regional Bengali and North Indian Devi puja items differ.",
+      "contents": [
+        { "en": "Red chunri", "hi": "लाल चुनरी", "qty": "1 piece" },
+        { "en": "Sindoor", "hi": "सिंदूर", "qty": "1 small pack" },
+        { "en": "Kumkum and haldi", "hi": "कुमकुम और हल्दी", "qty": "1 small pack each" },
+        { "en": "Red flowers / garland", "hi": "लाल फूल / माला", "qty": "1 offering (buy fresh)" },
+        { "en": "Coconut", "hi": "नारियल", "qty": "1 piece" },
+        { "en": "Kalash and mango leaves", "hi": "कलश और आम के पत्ते", "qty": "1 set" },
+        { "en": "Betel leaves and nuts", "hi": "पान और सुपारी", "qty": "5 leaves + 5 nuts" },
+        { "en": "Bangles / shringar", "hi": "चूड़ियां / श्रृंगार", "qty": "1 small set" },
+        { "en": "Fruits", "hi": "फल", "qty": "5 types, seasonal (buy fresh)" },
+        { "en": "Diya and incense", "hi": "दीपक और धूप", "qty": "1 set" }
+      ],
+      "buy_fresh": [
+        { "en": "Red flowers / garland", "hi": "लाल फूल / माला" },
+        { "en": "Mango & betel leaves", "hi": "आम और पान के पत्ते" },
+        { "en": "5 seasonal fruits", "hi": "5 प्रकार के फल" }
+      ]
+    },
+    {
+      "sku": "PP-SUND",
+      "slug": "sundarkand-path",
+      "name_en": "Sundarkand Path Kit",
+      "name_hi": "सुंदरकांड पाठ किट",
+      "category": "Hanuman / Path",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Complete Sundarkand Path & Hanuman worship samagri.",
+      "tradition_note": "Catalogue reference list. Confirm local and family-specific requirements before puja.",
+      "contents": [
+        { "en": "Sundarkand booklet", "hi": "सुंदरकांड पुस्तक", "qty": "1" },
+        { "en": "Hanuman image", "hi": "हनुमान चित्र", "qty": "1" },
+        { "en": "Sindoor", "hi": "सिंदूर", "qty": "1 small pack" },
+        { "en": "Chameli oil", "hi": "चमेली तेल", "qty": "50 ml" },
+        { "en": "Red flowers", "hi": "लाल फूल", "qty": "1 offering (buy fresh)" },
+        { "en": "Boondi / laddoo", "hi": "बूंदी / लड्डू", "qty": "250 g (buy fresh)" },
+        { "en": "Jaggery and roasted gram", "hi": "गुड़ और भुना चना", "qty": "100 g each" },
+        { "en": "Janeu", "hi": "जनेऊ", "qty": "1 piece" },
+        { "en": "Incense and camphor", "hi": "अगरबत्ती और कपूर", "qty": "1 set" },
+        { "en": "Diya and cotton wicks", "hi": "दीपक और रुई की बाती", "qty": "1 set" }
+      ],
+      "buy_fresh": [
+        { "en": "Red flowers", "hi": "लाल फूल" },
+        { "en": "Boondi / laddoo prasad", "hi": "बूंदी / लड्डू प्रसाद" }
+      ]
+    },
+    {
+      "sku": "PP-DIW",
+      "slug": "diwali-complete",
+      "name_en": "Diwali Complete Kit",
+      "name_hi": "दीपावली सम्पूर्ण किट",
+      "category": "Diwali / Lakshmi-Ganesh",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Lakshmi-Ganesh Deepawali puja kit with 11 clay diyas, kheel-batasha, and coins.",
+      "tradition_note": "Catalogue reference list. Offerings vary by region and family custom.",
+      "contents": [
+        { "en": "Lakshmi-Ganesh idols", "hi": "लक्ष्मी-गणेश मूर्ति", "qty": "1 pair" },
+        { "en": "Clay diyas", "hi": "मिट्टी के दीये", "qty": "11 pieces" },
+        { "en": "Cotton wicks", "hi": "रुई की बाती", "qty": "1 pack" },
+        { "en": "Ghee / oil", "hi": "घी / तेल", "qty": "100 ml" },
+        { "en": "Kheel and batasha", "hi": "खील और बताशा", "qty": "100 g each" },
+        { "en": "Coins", "hi": "पूजन सिक्के", "qty": "5 pieces" },
+        { "en": "Kumkum, haldi and rice", "hi": "कुमकुम, हल्दी और चावल", "qty": "1 small pack each" },
+        { "en": "Kalash and coconut", "hi": "कलश और नारियल", "qty": "1 each" },
+        { "en": "Flowers", "hi": "फूल", "qty": "1 offering (buy fresh)" },
+        { "en": "Camphor and incense", "hi": "कपूर और धूप", "qty": "1 set" }
+      ],
+      "buy_fresh": [
+        { "en": "Fresh flowers & marigold garland", "hi": "ताजे फूल और माला" }
+      ]
+    },
+    {
+      "sku": "PP-KAR",
+      "slug": "karwa-chauth",
+      "name_en": "Karwa Chauth Kit",
+      "name_hi": "करवा चौथ किट",
+      "category": "Vrat / Karwa Chauth",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Traditional Karwa Chauth thali essentials including karwa, sieve, and shringar.",
+      "tradition_note": "Catalogue reference list. Regional Karwa Chauth traditions differ across states.",
+      "contents": [
+        { "en": "Karwa", "hi": "करवा", "qty": "1 piece" },
+        { "en": "Sieve", "hi": "छलनी", "qty": "1 piece" },
+        { "en": "Diya", "hi": "दीपक", "qty": "1 piece" },
+        { "en": "Roli and rice", "hi": "रोली और चावल", "qty": "1 small pack each" },
+        { "en": "Moli", "hi": "मौली", "qty": "1 roll" },
+        { "en": "Sindoor", "hi": "सिंदूर", "qty": "1 small pack" },
+        { "en": "Mehendi", "hi": "मेहंदी", "qty": "1 cone" },
+        { "en": "Bangles", "hi": "चूड़ियां", "qty": "1 set" },
+        { "en": "Decorative thali", "hi": "सजावटी थाली", "qty": "1 piece" },
+        { "en": "Sweets / dry fruits", "hi": "मिठाई / मेवे", "qty": "1 small pack" }
+      ],
+      "buy_fresh": [
+        { "en": "Fresh flowers", "hi": "ताजे फूल" },
+        { "en": "Sargi / mathri as per family custom", "hi": "सरगी / मठरी (परिवार की परंपरा अनुसार)" }
+      ]
+    },
+    {
+      "sku": "PP-HAV",
+      "slug": "havan-essentials",
+      "name_en": "Havan Essentials Kit",
+      "name_hi": "हवन सामग्री किट",
+      "category": "Havan / Yagna",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Havan samagri, mango wood samidha, cow-dung cakes, black sesame, and barley.",
+      "tradition_note": "Catalogue reference list. Confirm exact quantities with your pandit.",
+      "contents": [
+        { "en": "Havan samagri", "hi": "हवन सामग्री", "qty": "250 g" },
+        { "en": "Mango wood sticks", "hi": "आम की समिधा", "qty": "1 small bundle" },
+        { "en": "Cow-dung cakes", "hi": "गोबर के उपले", "qty": "5 pieces" },
+        { "en": "Ghee", "hi": "घी", "qty": "250 ml" },
+        { "en": "Black sesame", "hi": "काला तिल", "qty": "50 g" },
+        { "en": "Barley", "hi": "जौ", "qty": "50 g" },
+        { "en": "Rice", "hi": "चावल", "qty": "100 g" },
+        { "en": "Dry coconut", "hi": "सूखा नारियल", "qty": "1 piece" },
+        { "en": "Camphor", "hi": "कपूर", "qty": "1 small pack" },
+        { "en": "Havan kund", "hi": "हवन कुंड", "qty": "1 optional reusable item" }
+      ],
+      "buy_fresh": [
+        { "en": "Fresh flowers", "hi": "ताजे फूल" }
+      ]
+    },
+    {
+      "sku": "PP-GRI",
+      "slug": "griha-pravesh",
+      "name_en": "Griha Pravesh Kit",
+      "name_hi": "गृह प्रवेश किट",
+      "category": "Housewarming / Griha Pravesh",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Housewarming puja samagri with Ganesh-Lakshmi image, kalash, and havan essentials.",
+      "tradition_note": "Catalogue reference list. Confirm exact ritual requirements with your pandit.",
+      "contents": [
+        { "en": "Ganesh-Lakshmi image", "hi": "गणेश-लक्ष्मी चित्र", "qty": "1 set" },
+        { "en": "Kalash", "hi": "कलश", "qty": "1 piece" },
+        { "en": "Coconut", "hi": "नारियल", "qty": "2 pieces" },
+        { "en": "Mango leaves", "hi": "आम के पत्ते", "qty": "5-11 leaves (buy fresh)" },
+        { "en": "Roli, haldi and rice", "hi": "रोली, हल्दी और चावल", "qty": "1 small pack each" },
+        { "en": "Moli", "hi": "मौली", "qty": "1 roll" },
+        { "en": "Flowers and garland", "hi": "फूल और माला", "qty": "1 offering (buy fresh)" },
+        { "en": "Havan samagri", "hi": "हवन सामग्री", "qty": "500 g" },
+        { "en": "Ghee and samidha", "hi": "घी और समिधा", "qty": "1 set" },
+        { "en": "Panchamrit ingredients", "hi": "पंचामृत सामग्री", "qty": "1 set (buy fresh dairy)" }
+      ],
+      "buy_fresh": [
+        { "en": "Mango leaves", "hi": "आम के पत्ते" },
+        { "en": "Flowers and toran garland", "hi": "फूल और माला" },
+        { "en": "Milk & curd for panchamrit", "hi": "पंचामृत के लिए दूध और दही" }
+      ]
+    },
+    {
+      "sku": "PP-VAS",
+      "slug": "vastu-shanti",
+      "name_en": "Vastu Shanti Kit",
+      "name_hi": "वास्तु शांति किट",
+      "category": "Vastu / Shanti Puja",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Vastu yantra, Navagraha grains, coloured cloth pieces, and havan samagri.",
+      "tradition_note": "Catalogue reference list. Confirm exact ritual requirements with your pandit.",
+      "contents": [
+        { "en": "Vastu yantra", "hi": "वास्तु यंत्र", "qty": "1 piece" },
+        { "en": "Kalash and coconut", "hi": "कलश और नारियल", "qty": "1 each" },
+        { "en": "Navagraha grains", "hi": "नवग्रह अनाज", "qty": "1 set of 9" },
+        { "en": "Coloured cloth pieces", "hi": "रंगीन वस्त्र", "qty": "9 small pieces, if prescribed" },
+        { "en": "Kumkum, haldi and akshat", "hi": "कुमकुम, हल्दी और अक्षत", "qty": "1 small pack each" },
+        { "en": "Flowers", "hi": "फूल", "qty": "1 offering (buy fresh)" },
+        { "en": "Havan samagri", "hi": "हवन सामग्री", "qty": "500 g" },
+        { "en": "Ghee", "hi": "घी", "qty": "250 ml" },
+        { "en": "Samidha", "hi": "समिधा", "qty": "1 bundle" },
+        { "en": "Camphor and incense", "hi": "कपूर और धूप", "qty": "1 set" }
+      ],
+      "buy_fresh": [
+        { "en": "Fresh flowers", "hi": "ताजे फूल" }
+      ]
+    },
+    {
+      "sku": "PP-VIV",
+      "slug": "vivah-puja",
+      "name_en": "Vivah Puja Kit",
+      "name_hi": "विवाह पूजा किट",
+      "category": "Marriage / Vivah Sanskar",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Wedding ritual samagri curated to be adapted to family and regional customs.",
+      "tradition_note": "Catalogue reference list. Vivah rituals vary significantly by region and family; confirm with your pandit.",
+      "contents": [
+        { "en": "Moli / sacred thread", "hi": "मौली / कलावा", "qty": "2 rolls" },
+        { "en": "Haldi and kumkum", "hi": "हल्दी और कुमकुम", "qty": "1 pack each" },
+        { "en": "Akshat rice", "hi": "अक्षत चावल", "qty": "250 g" },
+        { "en": "Coconut", "hi": "नारियल", "qty": "5 pieces, adjust to ritual" },
+        { "en": "Betel leaves and nuts", "hi": "पान और सुपारी", "qty": "11 each, adjust locally" },
+        { "en": "Janeu", "hi": "जनेऊ", "qty": "2 pieces" },
+        { "en": "Kalash", "hi": "कलश", "qty": "2 pieces" },
+        { "en": "Havan samagri and ghee", "hi": "हवन सामग्री और घी", "qty": "1 set" },
+        { "en": "Flowers and garlands", "hi": "फूल और माला", "qty": "As required (buy fresh)" },
+        { "en": "Sindoor and mangalsutra", "hi": "सिंदूर और मंगलसूत्र", "qty": "Ceremony-specific" }
+      ],
+      "buy_fresh": [
+        { "en": "Fresh flowers and garlands", "hi": "ताजे फूल और वरमाला" },
+        { "en": "Fresh betel leaves", "hi": "ताजे पान के पत्ते" }
+      ]
+    },
+    {
+      "sku": "PP-HAMP",
+      "slug": "premium-puja-hamper",
+      "name_en": "Premium Puja Hamper",
+      "name_hi": "प्रीमियम पूजा उपहार बॉक्स",
+      "category": "Gift / Premium Collection",
+      "status": "coming_soon",
+      "price_inr": null,
+      "stock": 0,
+      "is_visible": true,
+      "short_desc": "Gift-ready box with brass diya, guggal dhoop, dry fruits, and a personal message card.",
+      "tradition_note": "Catalogue reference list. Ideal for housewarmings, festivals, and family gifting.",
+      "contents": [
+        { "en": "Brass diya", "hi": "पीतल का दीपक", "qty": "1 piece" },
+        { "en": "Incense sticks", "hi": "अगरबत्ती", "qty": "1 premium pack" },
+        { "en": "Dhoop / guggal", "hi": "धूप / गुग्गुल", "qty": "1 pack" },
+        { "en": "Camphor", "hi": "कपूर", "qty": "1 pack" },
+        { "en": "Chandan and kumkum", "hi": "चंदन और कुमकुम", "qty": "1 small pack each" },
+        { "en": "Moli", "hi": "मौली", "qty": "1 roll" },
+        { "en": "Puja bell", "hi": "पूजा घंटी", "qty": "1 optional item" },
+        { "en": "Small puja thali", "hi": "छोटी पूजा थाली", "qty": "1 optional item" },
+        { "en": "Dry fruits / mishri", "hi": "मेवे / मिश्री", "qty": "1 gift pack" },
+        { "en": "Gift box and note card", "hi": "उपहार बॉक्स और संदेश कार्ड", "qty": "1 set" }
+      ],
+      "buy_fresh": [
+        { "en": "Fresh flowers (optional for gifting)", "hi": "ताजे फूल" }
+      ]
+    }
+  ]
+}

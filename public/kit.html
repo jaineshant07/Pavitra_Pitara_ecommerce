@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kit Details | Pavitra Pitara</title>
+  <meta name="description" content="View bilingual puja samagri contents, buy-fresh checklist, and regional ritual notes for Pavitra Pitara kits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-link">
+        <img src="/images/pavitra-pitara-logo.jpg" alt="Pavitra Pitara logo" class="brand-mini-logo" width="44" height="44">
+        <span>Pavitra Pitara<span class="brand-tagline-small">Bhakti ka Sahi Saathi</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/#launch-kits">Kits</a>
+        <a href="/track.html">Track Order</a>
+        <a href="/help.html">Help</a>
+        <button type="button" id="open-cart-btn" class="cart-btn" aria-label="Open Pitara cart">
+          Pitara <span id="cart-count" class="cart-badge">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <p><a href="/">← Back to all kits</a></p>
+      <div id="kit-detail-root">Loading kit details...</div>
+    </div>
+  </main>
+
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-label="Your Pitara Cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Your Pitara</h2>
+      <button type="button" id="close-cart-btn" class="drawer-close" aria-label="Close cart">×</button>
+    </div>
+    <div id="cart-drawer-items" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <div id="cart-drawer-summary"></div>
+      <a id="cart-checkout-link" href="/checkout.html" class="btn btn-primary w-full">Proceed to Checkout</a>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom footer-compact">
+      <p class="m-0">Pavitra Pitara — Bhakti ka Sahi Saathi • <a href="/help.html">Help &amp; Policies</a></p>
+    </div>
+  </footer>
+
+  <script src="/js/motion.js" defer></script>
+  <script src="/js/app.js" defer></script>
+  <script src="/js/kit.js" defer></script>
+</body>
+</html>

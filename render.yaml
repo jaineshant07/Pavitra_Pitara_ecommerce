@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: pavitra-pitara
+    runtime: node
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm run db:migrate && npm run db:seed && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"
+      - key: PGSSL
+        value: "true"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: pavitra-pitara-db
+          property: connectionString
+      - key: APP_ORIGIN
+        sync: false
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD_HASH
+        sync: false
+      - key: UPI_ID
+        sync: false
+      - key: UPI_PAYEE_NAME
+        value: Pavitra Pitara
+
+databases:
+  - name: pavitra-pitara-db
+    plan: basic-256mb
+    databaseName: pavitra_pitara
+    user: pavitra_pitara_user
