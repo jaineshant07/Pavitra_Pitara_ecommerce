@@ -62,20 +62,26 @@ Production-ready e-commerce web application for **Pavitra Pitara** (Indian puja 
 | `UPI_ID` | Merchant UPI ID shown after confirmation | `pavitrapitara@upi` |
 | `UPI_PAYEE_NAME` | Payee name shown with UPI ID | `Pavitra Pitara` |
 
-## Deploying to Render (Web Service + Managed PostgreSQL)
+## Deploying for free (Render + Neon)
 
-1. Push this `pavitra-pitara` directory to a GitHub/GitLab repository.
-2. In Render, choose **New -> Blueprint** and select the repo (`render.yaml` is included).
-3. Render provisions:
-   - A **Web Service** (`pavitra-pitara`) running `npm ci` and `npm run db:migrate && npm run db:seed && npm start`.
-   - A **Managed PostgreSQL** database (`pavitra-pitara-db`).
-4. In the Render Web Service **Environment** tab, set:
+Suitable for testing and demos. Render advises against using free instances for production.
+
+1. Create a free project on [Neon](https://neon.com) in the **Singapore** region and copy its connection string.
+2. In Render, choose **New -> Blueprint** and select this repository (`render.yaml` is included).
+3. Enter these values when Render asks, or in the service's **Environment** tab:
+   - `DATABASE_URL` = the Neon connection string
    - `APP_ORIGIN` = your `https://<service>.onrender.com` (or custom domain)
    - `ADMIN_PASSWORD_HASH` = your bcrypt hash
    - `UPI_ID` = your verified business UPI ID
-5. **Backups:** Enable automated daily PostgreSQL backups in the Render PostgreSQL dashboard, and regularly export orders via `/admin.html` -> **Export CSV**.
-6. **Go-Live Checklist:**
-   - Verify HTTPS is active and `NODE_ENV=production` (`Secure` cookies enabled).
-   - Confirm `UPI_ID` with a ₹1 test transfer.
-   - Place a test order, verify tracking, then cancel it in `/admin.html` to confirm stock returns.
-   - Add Razorpay only after business KYC is approved, verifying payment signatures and webhooks on the server.
+4. Each start runs `npm run db:migrate && npm run db:seed && npm start`.
+
+**Free plan limits**
+- The web service sleeps after 15 minutes without traffic and takes about a minute to wake.
+- Neon's free plan keeps only a short restore history, so export orders regularly via `/admin.html` -> **Export CSV**.
+
+**Before taking real orders**
+- Move the web service to a paid Render plan.
+- Verify HTTPS is active and `NODE_ENV=production` (`Secure` cookies enabled).
+- Confirm `UPI_ID` with a small test transfer.
+- Place a test order, verify tracking, then cancel it in `/admin.html` to confirm stock returns.
+- Add Razorpay only after business KYC is approved, verifying payment signatures and webhooks on the server.
